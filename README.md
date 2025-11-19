@@ -29,7 +29,7 @@ This backend API project is built with Node.js and Express. It uses Prisma to in
 
 This API is not publicly available as the database is configured locally and relies on GitHub secrets. This repo primarily serves to showcase my ability to build a backend API while keeping security, logging, and smooth error handling in mind.
 
-Feel free to set up your own PostgreSQL database and adapt the code!
+
 ## API Endpoints
 
 | Method | Endpoint | Description |
